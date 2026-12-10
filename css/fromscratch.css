@@ -92,9 +92,9 @@ iframe {
 
 tableau-viz {
     display: block;
-    width: 100%;
-    min-width: 0;
-    height: 900px;
+    width: 1600px;
+    min-width: 1600px;
+    height: 1200px;
 }
 
 @media (max-width: 600px) {
