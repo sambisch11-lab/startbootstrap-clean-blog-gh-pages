@@ -1,0 +1,59 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basketball</title>
+    <link rel="stylesheet" href="css/fromscratch.css">
+    <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="about.html">About</a> |
+        <a href="post.html">Sample Post</a> |
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <h1>Basketball</h1>
+    <p>Basketball takes practice, teamwork, and hard work.</p>
+
+    <div class="section">
+        <h2>BYU Memory Match</h2>
+        <p><a href="webapp.html">Play the game</a></p>
+    </div>
+
+    <div class="section">
+        <h2>Practice Plan</h2>
+        <ol>
+            <li>Practice ball handling
+                <ul>
+                    <li>Dribble with both hands</li>
+                    <li>Practice changing direction</li>
+                </ul>
+            </li>
+            <li>Practice shooting</li>
+            <li>Practice passing and defense</li>
+        </ol>
+    </div>
+
+    <div class="section">
+        <h2>Stephen Curry</h2>
+        <img src="assets/img/Steph%20Curry.jpg" alt="Stephen Curry playing basketball" width="400">
+    </div>
+
+    <div class="section">
+        <h2 id="video">Shooting Video</h2>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/bEKUNSlYPuc" title="Basketball shooting practice by Javier Dunk" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        <p>Video: “Basketball Shooting Practice” by Javier Dunk, licensed under <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons Attribution 3.0</a>.</p>
+        <p><a href="#video">Jump to the shooting video</a></p>
+    </div>
+
+    <div class="section">
+        <h2>Interactive NBA Statistics</h2>
+        <div class="tableau-container">
+            <tableau-viz src="https://public.tableau.com/views/NBAAnalysis_17549436755440/Dashboard1" device="desktop" toolbar="bottom" hide-tabs></tableau-viz>
+        </div>
+    </div>
+</body>
+</html>
