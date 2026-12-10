@@ -1,27 +1,93 @@
-﻿body {
-    background-color: #e8f1f8;
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 28px max(20px, calc((100% - 1100px) / 2));
+    background-color: #f2e7d5;
+    background-image:
+        radial-gradient(ellipse at 15% 10%, rgba(255, 255, 255, 0.82), transparent 38%),
+        radial-gradient(ellipse at 90% 38%, rgba(205, 119, 65, 0.13), transparent 32%),
+        linear-gradient(135deg, #f5eddf 0%, #ead7bc 100%);
+    background-attachment: fixed;
     color: #172b4d;
     font-family: Arial, sans-serif;
-    margin: 30px;
+    line-height: 1.6;
 }
 
-h1 {
+nav {
+    display: inline-block;
+    padding: 10px 18px;
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.72);
+    box-shadow: 0 5px 18px rgba(23, 43, 77, 0.08);
+}
+
+nav a,
+.section a {
+    color: #06477f;
+    font-weight: 700;
+}
+
+nav a {
+    margin: 0 5px;
+    text-decoration: none;
+}
+
+nav a:hover,
+.section a:hover {
     color: #c4511c;
 }
 
-.section {
-    margin: 20px 0;
-    padding: 15px;
-    background-color: white;
+h1 {
+    margin: 30px 0 4px;
+    color: #002e5d;
+    font-size: clamp(2.6rem, 7vw, 4.5rem);
+    letter-spacing: -0.04em;
+    line-height: 1.05;
 }
 
-img, iframe {
+body > p {
+    margin: 0 0 28px;
+    color: #526477;
+    font-size: 1.1rem;
+}
+
+.section {
+    margin: 18px 0;
+    padding: clamp(18px, 3vw, 28px);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.91);
+    box-shadow: 0 12px 32px rgba(23, 43, 77, 0.09);
+}
+
+.section h2 {
+    margin-top: 0;
+    color: #002e5d;
+}
+
+img,
+iframe {
     max-width: 100%;
+}
+
+.section img {
+    display: block;
+    height: auto;
+    border: 5px solid #fff;
+    border-radius: 14px;
+    box-shadow: 0 8px 22px rgba(23, 43, 77, 0.18);
+}
+
+.section iframe {
+    border: 0;
+    border-radius: 12px;
 }
 
 .tableau-container {
     width: 100%;
     overflow-x: auto;
+    border-radius: 10px;
 }
 
 tableau-viz {
@@ -29,4 +95,14 @@ tableau-viz {
     width: 100%;
     min-width: 1600px;
     height: 1200px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding-top: 16px;
+    }
+
+    nav {
+        border-radius: 14px;
+    }
 }
